@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gojiya Nikhil Jentibhai &ndash; Full-stack JavaScript developer</title>
+    <meta
+      name="description"
+      content="Portfolio of Gojiya Nikhil Jentibhai, a full-stack JavaScript developer working with React, Node.js, Express, PostgreSQL and Prisma."
+    />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <nav class="nav container" aria-label="Main">
+        <a class="brand" href="#top">Gojiya Nikhil</a>
+        <ul class="nav-links">
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero container" id="top">
+        <p class="eyebrow">Full-stack JavaScript developer</p>
+        <h1>Gojiya Nikhil Jentibhai</h1>
+        <p class="lead">
+          I build web applications from the database to the browser with React, Node.js, Express,
+          PostgreSQL and Prisma. I am a computer engineering graduate and have been working at
+          Codycious Software Development since May 2024.
+        </p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">See my projects</a>
+          <a class="button" href="https://github.com/NikhilAhir03">GitHub</a>
+          <a class="button" href="https://www.linkedin.com/in/gojiya-nikhil-77636643a/">LinkedIn</a>
+          <a class="button" href="mailto:nikhilgoziya25@gmail.com">Email me</a>
+        </div>
+      </section>
+
+      <section class="section container" id="about" aria-labelledby="about-title">
+        <h2 id="about-title">About</h2>
+        <div class="about">
+          <p>
+            I completed The Odin Project's Full Stack JavaScript path, which meant building more than
+            thirty projects: static pages and layouts, browser games, data structures written from
+            scratch, React apps, and back ends with authentication, file uploads and REST APIs.
+          </p>
+          <p>
+            My recent projects are full-stack apps backed by PostgreSQL. They use Prisma for the
+            database, Passport or JSON Web Tokens for logging in, and automated tests that run on
+            every push to GitHub. Each one has a README that explains what it does and how to run it.
+          </p>
+        </div>
+      </section>
+
+      <section class="section container" id="projects" aria-labelledby="projects-title">
+        <h2 id="projects-title">Featured projects</h2>
+        <ul class="projects">
+          <li class="project">
+            <h3>Hearth</h3>
+            <p class="project-kind">Social network</p>
+            <p>
+              Users write posts, like and comment, and follow each other. Follow requests have to be
+              accepted, the home feed shows posts from people you follow, and a guest button lets
+              anyone try the site without signing up.
+            </p>
+            <ul class="tags" aria-label="Built with">
+              <li>Express</li>
+              <li>Prisma</li>
+              <li>PostgreSQL</li>
+              <li>Passport</li>
+              <li>EJS</li>
+            </ul>
+            <a class="project-link" href="https://github.com/NikhilAhir03/odin-book">View code</a>
+          </li>
+
+          <li class="project">
+            <h3>Pigeon</h3>
+            <p class="project-kind">Messaging app</p>
+            <p>
+              One-to-one conversations that update without reloading the page, unread message
+              counts, online status, and profiles with a display name, bio and avatar colour.
+            </p>
+            <ul class="tags" aria-label="Built with">
+              <li>Express</li>
+              <li>Prisma</li>
+              <li>PostgreSQL</li>
+              <li>Passport</li>
+            </ul>
+            <a class="project-link" href="https://github.com/NikhilAhir03/odin-messaging-app">View code</a>
+          </li>
+
+          <li class="project">
+            <h3>Margin Notes</h3>
+            <p class="project-kind">Blog API with two front ends</p>
+            <p>
+              A REST API with JSON Web Token login, drafts and comments, plus a separate reading site
+              for visitors and a writing site where the author manages posts.
+            </p>
+            <ul class="tags" aria-label="Built with">
+              <li>REST API</li>
+              <li>Express</li>
+              <li>Prisma</li>
+              <li>JWT</li>
+            </ul>
+            <a class="project-link" href="https://github.com/NikhilAhir03/odin-blog-api">View code</a>
+          </li>
+
+          <li class="project">
+            <h3>Corner Goods</h3>
+            <p class="project-kind">Shop with a cart</p>
+            <p>
+              Home, shop and cart pages with React Router. Products come from the Fake Store API, the
+              cart link keeps a live count, and 28 tests cover the cart and the pages.
+            </p>
+            <ul class="tags" aria-label="Built with">
+              <li>React</li>
+              <li>React Router</li>
+              <li>Vitest</li>
+              <li>Testing Library</li>
+            </ul>
+            <a class="project-link" href="https://github.com/NikhilAhir03/odin-shopping-cart">View code</a>
+          </li>
+
+          <li class="project">
+            <h3>Seek and Spot</h3>
+            <p class="project-kind">Photo tagging game</p>
+            <p>
+              Find three characters hidden in a busy scene as fast as you can. The server checks every
+              guess, keeps the time so it cannot be faked, and saves the best scores.
+            </p>
+            <ul class="tags" aria-label="Built with">
+              <li>Express</li>
+              <li>Prisma</li>
+              <li>JavaScript</li>
+              <li>SVG</li>
+            </ul>
+            <a class="project-link" href="https://github.com/NikhilAhir03/odin-photo-tagging-app">View code</a>
+          </li>
+
+          <li class="project">
+            <h3>Cubby</h3>
+            <p class="project-kind">File uploader</p>
+            <p>
+              Upload files into folders, check their type and size on the server, and share a folder
+              through a link that expires.
+            </p>
+            <ul class="tags" aria-label="Built with">
+              <li>Express</li>
+              <li>Prisma</li>
+              <li>Passport</li>
+              <li>Multer</li>
+            </ul>
+            <a class="project-link" href="https://github.com/NikhilAhir03/odin-file-uploader">View code</a>
+          </li>
+        </ul>
+
+        <h3 class="subheading">More projects</h3>
+        <ul class="more-projects">
+          <li>
+            <a href="https://github.com/NikhilAhir03/odin-battleship">Battleship</a>
+            <span>The classic game against the computer, written test first with Jest.</span>
+          </li>
+          <li>
+            <a href="https://github.com/NikhilAhir03/odin-weather-app">Weather app</a>
+            <span>Forecasts from the Visual Crossing API.</span>
+          </li>
+          <li>
+            <a href="https://github.com/NikhilAhir03/odin-todo-list">Todo list</a>
+            <span>Projects, due dates and saving in the browser.</span>
+          </li>
+          <li>
+            <a href="https://github.com/NikhilAhir03/odin-memory-card">Memory card game</a>
+            <span>React game with dog photos from the Dog API.</span>
+          </li>
+          <li>
+            <a href="https://github.com/NikhilAhir03/odin-cv-application">CV builder</a>
+            <span>React forms that turn into a printable CV.</span>
+          </li>
+          <li>
+            <a href="https://github.com/NikhilAhir03/odin-members-only">Members Only</a>
+            <span>Clubhouse with anonymous messages and member roles.</span>
+          </li>
+          <li>
+            <a href="https://github.com/NikhilAhir03/odin-inventory-application">Inventory app</a>
+            <span>Stock for a music store, with Express and PostgreSQL.</span>
+          </li>
+          <li>
+            <a href="https://github.com/NikhilAhir03/odin-knights-travails">Knights Travails</a>
+            <span>Shortest knight path with breadth-first search.</span>
+          </li>
+          <li>
+            <a href="https://github.com/NikhilAhir03/odin-binary-search-trees">Binary search tree</a>
+            <span>A balanced tree built from scratch.</span>
+          </li>
+          <li>
+            <a href="https://github.com/NikhilAhir03/notes-api">Notes API</a>
+            <span>REST API with Python, FastAPI and SQLite.</span>
+          </li>
+          <li>
+            <a href="https://github.com/NikhilAhir03/expense-splitter">Expense Splitter</a>
+            <span>Python program that works out who owes whom.</span>
+          </li>
+          <li>
+            <a href="https://github.com/NikhilAhir03/hackerrank-sql-solutions">HackerRank SQL</a>
+            <span>Solutions to all 58 SQL practice challenges.</span>
+          </li>
+        </ul>
+        <p class="all-repos">
+          <a href="https://github.com/NikhilAhir03?tab=repositories">All repositories on GitHub</a>
+        </p>
+      </section>
+
+      <section class="section container" id="skills" aria-labelledby="skills-title">
+        <h2 id="skills-title">Skills</h2>
+        <div class="skills">
+          <div class="skill-group">
+            <h3>Front end</h3>
+            <ul class="tags">
+              <li>JavaScript</li>
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>React</li>
+              <li>React Router</li>
+              <li>Responsive design</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>Back end</h3>
+            <ul class="tags">
+              <li>Node.js</li>
+              <li>Express</li>
+              <li>REST APIs</li>
+              <li>Passport</li>
+              <li>JWT</li>
+              <li>EJS</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>Databases</h3>
+            <ul class="tags">
+              <li>PostgreSQL</li>
+              <li>Prisma</li>
+              <li>SQL</li>
+              <li>MySQL</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>Testing and tools</h3>
+            <ul class="tags">
+              <li>Jest</li>
+              <li>Vitest</li>
+              <li>Testing Library</li>
+              <li>Git and GitHub</li>
+              <li>GitHub Actions</li>
+              <li>Vite</li>
+              <li>webpack</li>
+              <li>Python</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section container" id="experience" aria-labelledby="experience-title">
+        <h2 id="experience-title">Experience and education</h2>
+        <ol class="timeline">
+          <li>
+            <p class="timeline-date">May 2024 &ndash; Present</p>
+            <h3>Codycious Software Development</h3>
+          </li>
+          <li>
+            <p class="timeline-date">2025</p>
+            <h3>B.E. Computer Engineering</h3>
+            <p>Lukhdhirji Engineering College</p>
+          </li>
+          <li>
+            <p class="timeline-date">The Odin Project</p>
+            <h3>Full Stack JavaScript path</h3>
+            <p>Foundations, HTML and CSS, JavaScript, React, Databases, Node.js and Getting Hired.</p>
+          </li>
+        </ol>
+      </section>
+
+      <section class="section container contact" id="contact" aria-labelledby="contact-title">
+        <h2 id="contact-title">Contact</h2>
+        <p>I am happy to hear about junior developer roles, projects or anything on this page.</p>
+        <ul class="contact-list">
+          <li>
+            <span class="contact-label">Email</span>
+            <a href="mailto:nikhilgoziya25@gmail.com">nikhilgoziya25@gmail.com</a>
+          </li>
+          <li>
+            <span class="contact-label">LinkedIn</span>
+            <a href="https://www.linkedin.com/in/gojiya-nikhil-77636643a/">linkedin.com/in/gojiya-nikhil-77636643a</a>
+          </li>
+          <li>
+            <span class="contact-label">GitHub</span>
+            <a href="https://github.com/NikhilAhir03">github.com/NikhilAhir03</a>
+          </li>
+        </ul>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">Gojiya Nikhil Jentibhai</div>
+    </footer>
+  </body>
+</html>
