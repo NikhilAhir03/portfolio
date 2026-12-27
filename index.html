@@ -3,10 +3,10 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Gojiya Nikhil Jentibhai &ndash; Full-stack JavaScript developer</title>
+    <title>Gojiya Nikhil Jentibhai &ndash; Senior Backend Engineer, Node.js and RAG</title>
     <meta
       name="description"
-      content="Portfolio of Gojiya Nikhil Jentibhai, a full-stack JavaScript developer working with React, Node.js, Express, PostgreSQL and Prisma."
+      content="Portfolio of Gojiya Nikhil Jentibhai, a senior backend engineer working with React, Node.js, Express, PostgreSQL and Prisma."
     />
     <link rel="icon" type="image/svg+xml" href="favicon.svg" />
     <link rel="stylesheet" href="styles.css" />
@@ -28,12 +28,12 @@
 
     <main id="main">
       <section class="hero container" id="top">
-        <p class="eyebrow">Full-stack JavaScript developer</p>
+        <p class="eyebrow">Senior Backend Engineer, Node.js and RAG</p>
         <h1>Gojiya Nikhil Jentibhai</h1>
         <p class="lead">
           I build web applications from the database to the browser with React, Node.js, Express,
           PostgreSQL and Prisma. I am a computer engineering graduate and have been working at
-          Codycious Software Development since May 2024.
+          Codycious Software Development since January 2022.
         </p>
         <div class="hero-actions">
           <a class="button button-primary" href="#projects">See my projects</a>
@@ -52,9 +52,10 @@
             scratch, React apps, and back ends with authentication, file uploads and REST APIs.
           </p>
           <p>
-            My recent projects are full-stack apps backed by PostgreSQL. They use Prisma for the
-            database, Passport or JSON Web Tokens for logging in, and automated tests that run on
-            every push to GitHub. Each one has a README that explains what it does and how to run it.
+            My main projects are a RAG app, a payments ledger and a live auction room. My full-stack
+            apps are backed by PostgreSQL. They use Prisma for the database, Passport or JSON Web
+            Tokens for logging in, and automated tests that run on every push to GitHub. Each one has
+            a README that explains what it does and how to run it.
           </p>
         </div>
       </section>
@@ -62,6 +63,61 @@
       <section class="section container" id="projects" aria-labelledby="projects-title">
         <h2 id="projects-title">Featured projects</h2>
         <ul class="projects">
+          <li class="project">
+            <h3>DocMind</h3>
+            <p class="project-kind">Document Q&amp;A app (RAG)</p>
+            <p>
+              Upload PDF, Word or Markdown files and ask questions about them. Each citation in an
+              answer opens the exact page and passage it came from. A set of 31 test questions measures
+              its search quality.
+            </p>
+            <ul class="tags" aria-label="Built with">
+              <li>NestJS</li>
+              <li>Laravel</li>
+              <li>PostgreSQL</li>
+              <li>pgvector</li>
+              <li>React</li>
+            </ul>
+            <a class="project-link" href="https://github.com/NikhilAhir03/docmind-rag">View code</a>
+          </li>
+
+          <li class="project">
+            <h3>Ledger Engine</h3>
+            <p class="project-kind">Payments ledger</p>
+            <p>
+              Moves money between accounts with no double spending, even with 600 requests at once.
+              Idempotency keys make retries safe, and tests on every push kill the server under load to
+              check that it recovers.
+            </p>
+            <ul class="tags" aria-label="Built with">
+              <li>NestJS</li>
+              <li>TypeScript</li>
+              <li>PostgreSQL</li>
+              <li>Kafka</li>
+            </ul>
+            <a class="project-link" href="https://github.com/NikhilAhir03/ledger-engine">View code</a>
+          </li>
+
+          <li class="project">
+            <h3>Haraji</h3>
+            <p class="project-kind">Live auction room</p>
+            <p>
+              Name your highest price and the site bids for you, while everyone watching sees each
+              change at once. A crash test kills the servers during a sale and checks that every bid is
+              stored exactly once.
+            </p>
+            <ul class="tags" aria-label="Built with">
+              <li>Node.js</li>
+              <li>TypeScript</li>
+              <li>Fastify</li>
+              <li>PostgreSQL</li>
+            </ul>
+            <div class="project-links">
+              <a class="project-link" href="https://github.com/NikhilAhir03/haraji">View code</a>
+              <a class="project-link" href="https://nikhilahir03.github.io/haraji/">Live demo</a>
+            </div>
+          </li>
+
           <li class="project">
             <h3>Hearth</h3>
             <p class="project-kind">Social network</p>
@@ -271,7 +327,7 @@
         <h2 id="experience-title">Experience and education</h2>
         <ol class="timeline">
           <li>
-            <p class="timeline-date">May 2024 &ndash; Present</p>
+            <p class="timeline-date">January 2022 &ndash; Present</p>
             <h3>Codycious Software Development</h3>
           </li>
           <li>
@@ -289,7 +345,7 @@
 
       <section class="section container contact" id="contact" aria-labelledby="contact-title">
         <h2 id="contact-title">Contact</h2>
-        <p>I am happy to hear about junior developer roles, projects or anything on this page.</p>
+        <p>I am happy to hear about backend roles, projects or anything on this page.</p>
         <ul class="contact-list">
           <li>
             <span class="contact-label">Email</span>

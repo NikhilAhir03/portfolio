@@ -14,8 +14,8 @@ course of The Odin Project.
 ## What is on the page
 
 - **About** - a short introduction.
-- **Featured projects** - six full-stack and React apps, each with a description, the tools it
-  uses and a link to its code.
+- **Featured projects** - a RAG app, a payments ledger, a live auction room, and six full-stack and
+  React apps. Each has a description, the tools it uses and a link to its code.
 - **More projects** - smaller apps, games, data structures and practice work.
 - **Skills** - front end, back end, databases, testing and tools.
 - **Experience and education** - where I work and what I studied.
